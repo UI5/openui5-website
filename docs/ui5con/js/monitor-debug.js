@@ -130,15 +130,19 @@
       if (vueInstance) {
         console.log('🔄 Refreshing Vue app with new time...');
 
-        // Recalculate the formatted lineup with new time
-        if (typeof vueInstance.formatLineup === 'function') {
-          vueInstance.formattedLineup = vueInstance.formatLineup();
-          console.log('✅ Recalculated session times');
-          console.log(`   Visible events: ${vueInstance.visibleEvents.length}`);
-          console.log(`   Total events: ${vueInstance.formattedLineup.length}`);
-        } else {
-          console.warn('formatLineup method not found');
+        // Update live session status with the new mocked time
+        if (vueInstance.updateLiveSession) {
+          vueInstance.updateLiveSession();
         }
+
+        // Force Vue to re-evaluate computed properties and re-render
+        if (vueInstance.$forceUpdate) {
+          vueInstance.$forceUpdate();
+          console.log('✅ Forced Vue re-render');
+        }
+
+        console.log(`   Visible events: ${vueInstance.visibleEvents.length}`);
+        console.log(`   Total events: ${vueInstance.formattedLineup.length}`);
       } else {
         console.warn('⚠️ Vue app not ready yet. Wait a moment and try again.');
       }
@@ -296,11 +300,6 @@
   window.Date.now = function() {
     return mockTime ? mockTime.getTime() : OriginalDate.now();
   };
-
-  console.log('🐛 Debug Monitor loaded!');
-  console.log('   Use DebugMonitor.showUI() to show debug controls');
-  console.log('   Or use DebugMonitor.setTestTime("2026-07-14T10:30:00+02:00")');
-  console.log('   Quick test: DebugMonitor.jumpToMidMorning()');
 
   // Auto-show UI after a short delay
   setTimeout(() => {

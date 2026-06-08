@@ -147,7 +147,8 @@
 											:class="{
 													break: isBreakSession(session),
 													pitch: isPitchSession(session),
-													expert: isExpertSession(session)
+													expert: isExpertSession(session),
+													live: session.isLive
 												}"
 											:style="`--start: ${timeToGridValue(session.startTime)}; --end: ${timeToGridValue(session.endTime)};`"
 											@click="openSessionDialog(session)"
@@ -175,7 +176,8 @@
 											:class="{
 													break: isBreakSession(session),
 													pitch: isPitchSession(session),
-													expert: isExpertSession(session)
+													expert: isExpertSession(session),
+													live: session.isLive
 												}"
 											:style="`--start: ${timeToGridValue(session.startTime)}; --end: ${timeToGridValue(session.endTime)};`"
 											@click="openSessionDialog(session)"
@@ -203,7 +205,8 @@
 											:class="{
 													break: isBreakSession(session),
 													pitch: isPitchSession(session),
-													expert: isExpertSession(session)
+													expert: isExpertSession(session),
+													live: session.isLive
 												}"
 											:style="`--start: ${timeToGridValue(session.startTime)}; --end: ${timeToGridValue(session.endTime)};`"
 											@click="openSessionDialog(session)"
@@ -231,7 +234,8 @@
 											:class="{
 													break: isBreakSession(session),
 													pitch: isPitchSession(session),
-													expert: isExpertSession(session)
+													expert: isExpertSession(session),
+													live: session.isLive
 												}"
 											:style="`--start: ${timeToGridValue(session.startTime)}; --end: ${timeToGridValue(session.endTime)};`"
 											@click="openSessionDialog(session)"
@@ -323,7 +327,8 @@
 									class="agenda-slot"
 									:class="{
 											break: isBreakSession(session),
-											pitch: isPitchSession(session)
+											pitch: isPitchSession(session),
+											live: session.isLive
 										}"
 									v-cloak>
 									<div class="agenda-slot-header">
@@ -834,6 +839,7 @@
 	<script src="./components/footer-section.component.js"></script>
 	<script src="./js/proposal-lineup.js"></script>
 	<script src="./js/speaker-lineup.js"></script>
+	<script src="./js/agenda-debug.js"></script>
 	<script src="./js/main.js"></script>
 
 </body>
