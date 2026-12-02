@@ -176,7 +176,8 @@
 	}
 }
 
-@media screen and (max-width: 768px) {
+@media (width <= 768px) {
+	
 	.anchor-nav {
 		display: none;
 	}
@@ -186,7 +187,8 @@
 	}
 }
 
-@media screen and (min-width: 769px) {
+@media (width >= 769px) {
+	
 	.mobile-nav {
 		display: none;
 	}

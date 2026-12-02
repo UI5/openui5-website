@@ -75,7 +75,7 @@
 }
 
 /* Enhanced for larger screens */
-@media (min-width: 768px) {
+@media (width >= 768px) {
 	
 	.community-carousel-track {
 		gap: 1.5rem;

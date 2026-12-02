@@ -61,7 +61,7 @@
 }
 
 /* Tablet and up */
-@media (min-width: 768px) {
+@media (width >= 768px) {
 	
 	.footer-content {
 		grid-template-columns: 1fr 2fr;
@@ -87,7 +87,7 @@
 }
 
 /* Desktop */
-@media (min-width: 1024px) {
+@media (width >= 1024px) {
 	
 	.footer-content {
 		grid-template-columns: 1fr 3fr;
