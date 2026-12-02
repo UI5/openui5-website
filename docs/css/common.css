@@ -917,10 +917,6 @@ article {
 	margin: 0;
 	padding: 0;
 	list-style: none;
-
-	h4 {
-		color: var(--brand-color);
-	}
 }
 
 .head-icon {
