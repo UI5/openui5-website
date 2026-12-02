@@ -37,7 +37,6 @@
 	
 	li:nth-child(even) {
 		color: var(--text-color-contrast);
-		border: 0.0625rem solid var(--text-color-contrast);
 		background-color: var(--background-color-dark);
 	}
 	
