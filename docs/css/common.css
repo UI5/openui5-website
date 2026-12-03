@@ -34,6 +34,10 @@
 	--brand-color-light-secondary: #53B8DE;
 	--brand-color-light-bg: #fff;
 
+	--tag-color-core: #111143;
+	--tag-color-community: #4A63C8;
+	--tag-color-new: var(--brand-color-light-secondary);
+	
 	/* Fonts */
 	--font-family-syne: "Syne", "72", sans-serif;
 }
@@ -1096,7 +1100,7 @@ article {
 	}
 	
 	a {
-		color: #4A63C8; /* FIX ME */
+		color: var(--tag-color-community); /* FIX ME */
 	}
 }
 
@@ -1118,19 +1122,19 @@ article {
 	}
 	
 	&.tag-core {
-		color: #0070F2;
+		color: var(--tag-color-core);
 		border-color: currentColor;
 		background-color: color-mix(in srgb, currentColor 10%, transparent);
 	}
 	
 	&.tag-community {
-		color: #4A63C8;
+		color: var(--tag-color-community);
 		border-color: currentColor;
 		background-color: color-mix(in srgb, currentColor 10%, transparent);
 	}
 	
 	&.tag-new {
-		color: var(--brand-color-light-secondary);
+		color: var(--tag-color-new);
 		border-color: currentColor;
 		background-color: color-mix(in srgb, currentColor 10%, transparent);
 	}
@@ -1297,6 +1301,7 @@ footer {
 
 .stat-container {
 	padding-block: 0 1rem;
+	margin-block: -1rem;
 }
 
 .stat-grid {
@@ -1371,5 +1376,9 @@ footer {
 		--text-color: #F4F1EC;
 		--text-color-contrast: #F4F1EC;
 		--btn-bg-color: var(--brand-color);
+		
+		--tag-color-core: #9BACD8;
+		--tag-color-community: var(--brand-color-alt);
+		--tag-color-new: #0070F2;
 	}
 }
