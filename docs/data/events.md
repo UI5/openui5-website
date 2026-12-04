@@ -1,5 +1,22 @@
 # Events
 ```yaml
+title: UI5ers live (December '26)
+subTitle: 45 minute webcast
+location: Online
+logo: images/events/ui5ers.svg
+speakers:
+  - Arnaud Buchholz
+  - Peter Muessig
+url: 'https://youtube.com/live/dX7QFpdoNn4'
+recordingUrl: https://youtube.com/live/dX7QFpdoNn4
+id: ui5ers-64
+start: '2026-12-10 15:15 Europe/Berlin'
+end: '2026-12-10 16:00 Europe/Berlin'
+```
+ui5-test-runner v6 is out. Arnaud Buchholz explains the architectural changes, demonstrates the runner, and introduces its built-in MCP server, which makes the latest documentation available to compatible AI assistants to support migration from v5. 
+
+Peter Muessig covers updates across all existing easy-ui5 generator templates, including the move from Karma to ui5-test-runner for coverage testing, and gives an overview of other improvements he has made.
+```yaml
 title: UI5ers live (November '26)
 subTitle: 45 minute webcast
 location: Online
