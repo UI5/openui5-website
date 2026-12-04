@@ -187,6 +187,20 @@
         return;
       }
 
+      // Filter past events to the last 2 calendar years (current year and previous year).
+      // Upcoming events are always kept, regardless of year.
+      const now = Date.now();
+      const eventEndCutoff = end.ts + (start.isDateOnly && end.isDateOnly ? 86400000 : 0);
+      const isPast = now > eventEndCutoff;
+      if (isPast) {
+        const currentYear = new Date(now).getFullYear();
+        const eventYear = new Date(start.ts).getFullYear();
+        if (eventYear < currentYear - 1) {
+          // Skip past events older than the previous year
+          return;
+        }
+      }
+
       // Event is valid, add to list
       validEvents.push({
         id: e.id,
