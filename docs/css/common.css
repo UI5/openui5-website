@@ -36,7 +36,7 @@
 
 	--tag-color-core: #111143;
 	--tag-color-community: #4A63C8;
-	--tag-color-new: var(--brand-color-light-secondary);
+	--tag-color-new: #0060D0;
 	
 	/* Fonts */
 	--font-family-syne: "Syne", "72", sans-serif;
@@ -587,6 +587,7 @@ a {
 	&:is(:hover) {
 		background: var(--brand-color-btn-secondary);
 		border-color: var(--brand-color-btn-secondary);
+		text-decoration: none;
 	}
 
 	&:is(:focus) {
