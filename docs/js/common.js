@@ -43,7 +43,7 @@ document.addEventListener('DOMContentLoaded', function () {
 			</a>
 		</li>
 		<li>
-			<a href="documentation.html" class="${isActive('documentation') ? 'active' : ''}" ${isActive('documentation') ? 'aria-current="true"' : 'false'}>Documentation</a>
+			<a href="https://sdk.openui5.org/" rel="external" target="_blank" hreflang="en"  class="${isActive('documentation') ? 'active' : ''}" ${isActive('documentation') ? 'aria-current="true"' : 'false'}>SDK</a>
 		</li>
 		<li>
 			<a href="releases.html" class="${isActive('releases') ? 'active' : ''}" ${isActive('releases') ? 'aria-current="true"' : 'false'}>Releases</a>
@@ -108,7 +108,7 @@ document.addEventListener('DOMContentLoaded', function () {
 	
 	<ul class="mobile-nav-menu">
 		<li>
-			<a href="documentation.html" class="${isActive('documentation') ? 'active' : ''}" ${isActive('documentation') ? 'aria-current="true"' : ''}>Documentation</a>
+			<a href="https://sdk.openui5.org/" rel="external" target="_blank" hreflang="en" class="${isActive('documentation') ? 'active' : ''}" ${isActive('documentation') ? 'aria-current="true"' : ''}>SDK</a>
 		</li>
 		<li>
 			<a href="releases.html" class="${isActive('releases') ? 'active' : ''}" ${isActive('releases') ? 'aria-current="true"' : ''}>Releases</a>
@@ -205,14 +205,15 @@ document.addEventListener('DOMContentLoaded', function () {
 					<ul>
 						<li><a href="#quick-start">Quick Start</a></li>
 						<li><a href="#installation">Installation</a></li>
-						<li><a href="#tutorial">Tutorial</a></li>
+						<li><a href="https://ui5.github.io/tutorials/" rel="external">Tutorial</a></li>
 					</ul>
 				</div>
 
 				<div class="footer-section">
 					<h2>News</h2>
 					<ul>
-						<li><a href="#faq">FAQ</a></li>
+						<li><a href="events.html">Events</a></li>
+						<li><a href="#newsletter">Newsletter</a></li>
 					</ul>
 				</div>
 
@@ -220,7 +221,9 @@ document.addEventListener('DOMContentLoaded', function () {
 					<h2>Community</h2>
 					<ul>
 						<li><a href="#contribute">Contribute</a></li>
-						<li><a href="#events">Events</a></li>
+						<li><a href="#report">Report Issue</a></li>
+						<li><a href="https://bestofui5.org/" rel="external">Ecosystem</a></li>
+						<li><a href="guidelines.html">Branding</a></li>
 					</ul>
 				</div>
 

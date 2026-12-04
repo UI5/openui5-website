@@ -35,10 +35,11 @@
 		flex-direction: column;
 	}
 	
+	/* 	
 	li:nth-child(even) {
 		color: var(--text-color-contrast);
 		background-color: var(--background-color-dark);
-	}
+	} */
 	
 	blockquote::before {
 		content: open-quote;

@@ -256,3 +256,22 @@
 		grid-template-columns: 1fr 1fr 1fr;
 	}
 }
+
+@media (prefers-color-scheme: dark) {
+	
+	.event-list .submit-event {
+		border-color: var(--text-color);
+	}
+	
+	.timezone li small {
+		color: var(--text-color);
+	}
+	
+	.year-label{
+		color: var(--text-color);
+	}
+	
+	.year-separator-inner::after {
+		background-color: var(--text-color)
+	}
+}
