@@ -16,7 +16,7 @@
 			padding-inline: 1rem;
 
 			&.active {
-				border-bottom: 2px solid var(--brand-color);
+				border-bottom: 2px solid var(--text-color);
 				color: var(--text-color);
 			}
 		}
@@ -63,6 +63,7 @@
 			background-position: 50% 50%;
 			background-repeat: no-repeat;
 			background-size: 50%;
+			z-index: 2;
 		}
 	}
 
@@ -71,16 +72,38 @@
 		display: flex;
 		flex-direction: column;
 		height: 100%;
+		isolation: isolate;
 		border-radius: 1rem;
-		border: 2px solid var(--dark-brand-color);
+		background: var(--background-color-alternate);
+		border: 1px solid transparent;
 		color: var(--text-color);
-		transition: all .2s ease-in-out;
+		transition:
+			box-shadow 0.3s ease,
+			border-color 0.3s ease;
+		&::before {
+			content: '';
+			position: absolute;
+			inset-block-start: 0;
+			inset-inline: 0;
+			height: 1rem;
+			overflow: hidden;
+			border-start-start-radius: 1rem;
+			border-start-end-radius: 1rem;
+			background-image: linear-gradient(90deg, var(--brand-color-dark-secondary), var(--brand-color-dark-primary));
+			background-repeat: no-repeat;
+			background-position: top left;
+			background-size: 0 3px;
+			transition: background-size 0.35s ease;
+			pointer-events: none;
+			z-index: 1;
+		}
 
 		&:is(:hover, :focus, :focus-within) {
-			box-shadow: 0 0 0 2px var(--brand-color-alt);
+			border-color: color-mix(in srgb, var(--brand-color-alt) 40%, transparent);
+			box-shadow: 0 0.75rem 1.75rem color-mix(in srgb, var(--brand-color) 18%, transparent);
 
-			h3 {
-				color: var(--brand-color);
+			&::before {
+				background-size: 100% 3px;
 			}
 		}
 	}
@@ -89,6 +112,9 @@
 	.submit-event a {
 		padding: 24px;
 		cursor: pointer;
+		display: flex;
+		flex-direction: column;
+		height: 100%;
 
 		&:is(:focus) {
 			outline: none;
@@ -98,13 +124,17 @@
 	h3 {
 		margin: 0;
 		transition: all .2s ease-in-out;
-		color: var(--text-color);
+		color: var(--tag-color-community);
 		display: -webkit-box;
 		-webkit-line-clamp: 2;
 		-webkit-box-orient: vertical;
 		overflow: hidden;
 		hyphens: auto;
 		line-break: after-white-space;
+	}
+
+	.event-title {
+		color: var(--tag-color-community);
 	}
 
 	.event-desc {
@@ -115,6 +145,8 @@
 		text-wrap: pretty;
 		text-align: center;
 		justify-content: center;
+		background: transparent;
+		border: 1px solid var(--dark-brand-color);
 
 		a {
 			align-items: center;
@@ -122,7 +154,7 @@
 		}
 
 		svg {
-			color: var(--brand-color);
+			color: var(--tag-color-community);
 			height: 36px;
 			aspect-ratio: 1/1;
 			margin-block-end: 1rem;
@@ -135,11 +167,17 @@
 	}
 }
 
+@media (prefers-reduced-motion: reduce) {
+	.event-list [role="listitem"],
+	.event-list [role="listitem"]::before {
+		transition: none;
+	}
+}
+
 .event-list--past {
 
 	[role="listitem"] {
 		background: var(--background-color-alternate);
-		border: none;
 	}
 
 	.event-details {
@@ -152,6 +190,7 @@
 	flex-direction: row;
 	flex-wrap: nowrap;
 	gap: .5rem;
+	height: 100%;
 
 	div {
 		flex: 1;
@@ -177,6 +216,11 @@
 	}
 }
 
+.event-time {
+	display: flex;
+	align-items: center;
+}
+
 .busy {
 	text-align: center;
 	margin: auto;
@@ -196,17 +240,29 @@
 
 .event-countdown {
 	display: inline-block;
-	background: var(--brand-color);
+	background-color: 
+		color-mix(in srgb, currentColor 10%, transparent);
 	padding: .2rem .5rem;
-	color: var(--text-color-contrast);
+	color: var(--tag-color-core);
 	border-radius: 4px;
 	font-size: .85rem;
 	margin-inline: .3rem;
 }
 
 .event-platform {
-	color: var(--dark-brand-color);
-	opacity: .7;
+	align-self: center;
+	display: inline-block;
+	vertical-align: middle;
+	padding: .3rem .5rem;
+	border-radius: .8rem;
+	line-height: 1;
+	font-family: '72', sans-serif;
+	font-size: .85rem;
+	font-weight: 600;
+	text-transform: uppercase;
+	color: var(--tag-color-core);
+	border: 1px solid currentColor;
+	background-color: color-mix(in srgb, currentColor 10%, transparent);
 }
 
 .year-separator {
@@ -258,6 +314,22 @@
 }
 
 @media (prefers-color-scheme: dark) {
+	:root {
+		--background-color: #252541;
+		--background-color-alternate: #1B1B35;
+		--background-color-dark: #252D52;
+		--brand-color: #111143;
+		--brand-color-alt: #F98613;
+		--brand-color-contrast: #b9d5e8; /* #FF741A */
+		--dark-brand-color: #223548;
+		--text-color: #F4F1EC;
+		--text-color-contrast: #F4F1EC;
+		--btn-bg-color: var(--brand-color);
+		
+		--tag-color-core: #9BACD8;
+		--tag-color-community: var(--brand-color-alt);
+		--tag-color-new: #0070F2;
+	}
 	
 	.event-list .submit-event {
 		border-color: var(--text-color);

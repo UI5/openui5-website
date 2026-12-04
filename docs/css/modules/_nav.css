@@ -28,14 +28,81 @@
 	&:first-child {
 		margin-inline-end: auto;
 	}
-	
+
 	a {
 		color: var(--text-color-contrast);
+	}
+
+	/* Nav text links (exclude logo + github icon): a thin underline marks
+	   them as links at rest; on hover a thick orange brand-gradient bar
+	   wipes in from the left on top, matching the card accent bar. */
+	a:not(:has(.logo)):not(:has(.github)) {
+		text-decoration: none;
+		padding-block: 0.15rem 0.3rem;
+		padding-inline: 0.25rem;
+		background-image:
+			/* thick orange bar (grows on hover) */
+			linear-gradient(
+				90deg,
+				var(--brand-color-dark-secondary),
+				var(--brand-color-dark-primary)
+			),
+			/* thin resting underline */
+			linear-gradient(
+				color-mix(in srgb, var(--text-color-contrast) 40%, transparent),
+				color-mix(in srgb, var(--text-color-contrast) 40%, transparent)
+			);
+		background-repeat: no-repeat;
+		background-position: left bottom, left bottom;
+		background-size: 0 0.1875rem, 100% 0.0625rem;
+		transition: background-size 0.35s ease;
+
+		&:is(:hover, :focus-visible) {
+			background-size: 100% 0.1875rem, 100% 0.0625rem;
+		}
+
+		/* Focus: keep the filled orange bottom bar and add a thin orange
+		   border surrounding the text, matching the card focus. */
+		&:focus-visible {
+			outline: none;
+			border-radius: 0.25rem;
+			box-shadow: 0 0 0 0.0625rem color-mix(in srgb, var(--brand-color-alt) 60%, transparent);
+		}
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.anchor-nav li a {
+		transition: none;
 	}
 }
 
 .anchor-nav .logo {
 	height: 2.8rem;
+}
+
+/* Logo link: spacing so the focus ring clears the image. No resting underline
+   or hover bar; on focus, show the thick orange bar plus the ring like siblings. */
+.anchor-nav li a:has(.logo) {
+	display: inline-flex;
+	padding: 0.3rem 0.4rem;
+	background-image:
+		linear-gradient(
+			90deg,
+			var(--brand-color-dark-secondary),
+			var(--brand-color-dark-primary)
+		);
+	background-repeat: no-repeat;
+	background-position: left bottom;
+	background-size: 0 0.1875rem;
+	transition: background-size 0.35s ease;
+
+	&:focus-visible {
+		outline: none;
+		border-radius: 0.25rem;
+		background-size: 100% 0.1875rem;
+		box-shadow: 0 0 0 0.0625rem color-mix(in srgb, var(--brand-color-alt) 60%, transparent);
+	}
 }
 
 .anchor-nav .github {

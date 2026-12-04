@@ -121,9 +121,8 @@
 }
 
 .carousel-dots button.active {
-	transition: all 0.7s;
 	background-color: var(--brand-color-alt);
-	outline: 
+	outline: none;
 }
 
 .carousel-meta {
