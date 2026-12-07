@@ -19,7 +19,7 @@
   "keywords": [],
   "devDependencies": {
     "browser-sync": "3.0.4",
-    "lockfile-lint": "5.1.0"
+    "lockfile-lint": "5.1.1"
   },
   "engines": {
     "node": "20.x || 22.x || >=24"
