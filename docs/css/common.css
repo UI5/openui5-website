@@ -574,6 +574,7 @@ a {
 
 a.nav-link,
 a.footer-link {
+	color: var(--text-color-contrast);
 	text-decoration: none;
 	padding-block: 0.15rem 0.3rem;
 	padding-inline: 0.25rem;
@@ -951,9 +952,9 @@ article {
 	background: url(../images/header-phoenix.svg) 95% 0% no-repeat;
 	background-size: 100% 90%;
 	background-blend-mode: lighten;
-	
+
 	@media (width >= 700px) {
-		
+
 		& {
 			padding-block: 2rem;
 			background-size: auto 90%;
