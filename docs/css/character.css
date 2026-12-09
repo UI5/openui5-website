@@ -1,0 +1,174 @@
+.phoenix-hover {
+	transform-box: fill-box;
+	transform-origin: 50% 70%;
+	will-change: transform;
+}
+
+/* Bird 1 */
+.phoenix-hover--bob {
+	animation: phoenix-bob 4s ease-in-out infinite;
+}
+
+@keyframes phoenix-bob {
+	
+	0%,
+	100% {
+		transform: translateY(0) rotate(0deg);
+	}
+	
+	50% {
+		transform: translateY(-5px) rotate(-3deg);
+	}
+}
+
+/* Bird 2 */
+.phoenix-hover--hop {
+	transform-origin: 50% 100%; 
+	animation: phoenix-hop 5s ease-in-out infinite;
+}
+
+@keyframes phoenix-hop {
+	
+	0%,
+	62%,
+	100% {
+		transform: translateY(0) scaleY(1);
+	}
+	
+	68% {
+		transform: translateY(0) scaleY(0.98); 
+	}
+	
+	80% {
+		transform: translateY(-4px) scaleY(1.01);
+	}
+	
+	90% {
+		transform: translateY(0) scaleY(1);
+	}
+}
+
+/* Bird 3 */
+.phoenix-hover--sway {
+	transform-origin: 50% 90%;
+	animation: phoenix-sway 5s ease-in-out infinite;
+}
+
+@keyframes phoenix-sway {
+	
+	0%,
+	100% {
+		transform: rotate(-2.5deg);
+	}
+	
+	50% {
+		transform: rotate(2.5deg);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	
+	.phoenix-hover {
+		animation: none;
+	}
+}
+
+.blink {
+	animation-name: blink;
+	animation-timing-function: ease;
+	animation-duration: 10s;
+	animation-fill-mode: forwards;
+	animation-iteration-count: infinite;
+	transform-origin: 50% 56%;
+}
+
+
+.blink-2 {
+	animation-name: blink-2;
+	animation-timing-function: ease;
+	animation-duration: 9s;
+	animation-fill-mode: forwards;
+	animation-iteration-count: infinite;
+	transform-origin: 50% 46%;
+}
+
+.blink-3 {
+	animation-name: blink-3;
+	animation-timing-function: ease;
+	animation-duration: 9s;
+	animation-fill-mode: forwards;
+	animation-iteration-count: infinite;
+	transform-origin: 50% 56%;
+}
+
+@keyframes blink {
+	0% {
+		transform: none;
+	}
+	2% {
+		transform: none;
+	}
+	3% {
+		transform: scale(1, .1);
+	}
+	4% {
+		transform: none;
+	}
+	54% {
+		transform: none;
+	}
+	55% {
+		transform: scale(1, .1);
+	}
+	56% {
+		transform: none;
+	}
+}
+
+@keyframes blink-2 {
+	0% {
+		transform: none;
+	}
+	9% {
+		transform: none;
+	}
+	10% {
+		transform: scale(1, .1);
+	}
+	11% {
+		transform: none;
+	}
+	50% {
+		transform: none;
+	}
+	51% {
+		transform: scale(1, .1);
+	}
+	52% {
+		transform: none;
+	}
+}
+
+@keyframes blink-3 {
+	0% {
+		transform: none;
+	}
+	13% {
+		transform: none;
+	}
+	14% {
+		transform: scale(1, .1);
+	}
+	15% {
+		transform: none;
+	}
+	60% {
+		transform: none;
+	}
+	61% {
+		transform: scale(1, .1);
+	}
+	62% {
+		transform: none;
+	}
+}
