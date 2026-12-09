@@ -67,10 +67,25 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-	
+
 	.phoenix-hover {
 		animation: none;
 	}
+}
+
+/*
+ * Bird-as-cursor
+ */
+#box-section,
+#box-section * {
+	cursor: url(../images/birdy-cursor.svg) 24 8, auto;
+}
+
+
+#box-section a,
+#box-section button,
+#box-section [role="button"] {
+	cursor: pointer;
 }
 
 .blink {

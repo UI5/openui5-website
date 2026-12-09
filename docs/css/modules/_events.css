@@ -1,34 +1,102 @@
 .timezone {
-	text-align: right;
-	margin: 0;
-	padding: 0;
+	gap: 0.25rem;
+	display: flex;
+	padding: .25rem;
 	list-style: none;
+	width: fit-content;
+	margin: 0 0 0 auto;
+	border-radius: .9rem;
+	background-color: color-mix(in srgb, var(--text-color) 7%, transparent);
+	border: 0.0625rem solid color-mix(in srgb, var(--text-color) 10%, transparent);
 
 	li {
-		display: inline-block;
+		display: block;
 		text-align: center;
-		min-width: 130px;
 
 		a {
+			display: grid;
+			text-align: left;
+			min-width: 130px;
+			column-gap: 0.6rem;
+			align-items: center;
+			padding-block: 0.5rem;
 			text-decoration: none;
-			display: block;
-			padding-block: .4rem;
-			padding-inline: 1rem;
+			border-radius: 0.65rem;
+			padding-inline: 1.1rem;
+			background-color: transparent;
+			grid-template-columns: auto 1fr;
+			border: 0.0625rem solid transparent;
+			color: color-mix(in srgb, var(--text-color) 55%, transparent);
+			transition:
+				background-color .28s ease,
+				border-color .28s ease,
+				color .28s ease,
+				box-shadow .28s ease;
+
+			&::before {
+				content: "";
+				width: 1.2rem;
+				height: 1.2rem;
+				grid-row: 1 / span 2;
+				background-color: currentColor;
+				mask-position: center;
+				mask-repeat: no-repeat;
+				mask-size: contain;
+				-webkit-mask-position: center;
+				-webkit-mask-repeat: no-repeat;
+				-webkit-mask-size: contain;
+				transition: background-color .28s ease;
+			}
+
+			&:hover:not(.active) {
+				color: color-mix(in srgb, var(--text-color) 80%, transparent);
+			}
 
 			&.active {
-				border-bottom: 2px solid var(--text-color);
 				color: var(--text-color);
+				border-color: var(--brand-color-alt);
+				background-color: color-mix(in srgb, var(--background-color) 85%, #fff);
+				box-shadow: 0 0.0625rem 0.25rem rgba(0, 0, 0, .18);
 			}
+
+			&.active::before {
+				background-color: var(--brand-color-alt);
+			}
+		}
+
+		&:first-child a::before {
+			mask-image: url("../../images/icons/timer.svg");
+			-webkit-mask-image: url("../../images/icons/timer.svg");
+		}
+
+		&:last-child a::before {
+			mask-image: url("../../images/icons/website.svg");
+			-webkit-mask-image: url("../../images/icons/website.svg");
 		}
 
 		span {
 			display: block;
-			font-size: 1.1rem;
+			font-weight: 700;
+			line-height: 1.15;
+			font-size: 1.05rem;
 		}
 
 		small {
-			color: var(--dark-brand-color);
+			opacity: 0.75;
+			display: block;
+			color: inherit;
+			font-size: .8rem;
+			font-weight: 400;
+			line-height: 1.15;
 		}
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+	.timezone li a,
+	.timezone li a::before {
+		transition: none;
 	}
 }
 
@@ -334,11 +402,7 @@
 	.event-list .submit-event {
 		border-color: var(--text-color);
 	}
-	
-	.timezone li small {
-		color: var(--text-color);
-	}
-	
+
 	.year-label{
 		color: var(--text-color);
 	}
