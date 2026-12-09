@@ -34,6 +34,7 @@
 
 	<link rel="stylesheet" href="./css/common.css" />
 	<link rel="stylesheet" href="./css/modules.css" />
+	<link rel="stylesheet" href="./css/releases.css" />
 
 	<script src="js/common.js"></script>
 	<script src="js/releases.js"></script>
@@ -52,140 +53,181 @@
 
 	<main id="main">
 
-		<section class="">
-			<div class="wrap">
-
-				<h1 class="section-heading">
-					<span>Releases</span>
-				</h1>
-
-			</div>
-		</section>
-
-		<section class="alternate">
-			<div class="wrap">
-
-				<h2 class="section-heading sr-only">
-					<span>Download the latest releases</span>
-				</h2>
-
-				<a id="stable-release-btn" class="btn btn-shape" href="https://sdk.openui5.org/" rel="follow external" hreflang="en" style="display: none;">Download Stable Release</a>
-
-				<a class="btn btn-shape" href="https://openui5nightly.hana.ondemand.com/" rel="follow external" hreflang="en">Browse Nightly Demo Kit</a>
-
-			</div>
-		</section>
-
 		<section>
 			<div class="wrap">
-				<h2>Consume</h2>
+				<h1 class="section-heading"><span>Releases</span></h1>
+				<p class="section-subheading">Download the latest production-ready OpenUI5 distribution or test upcoming features in the nightly build.</p>
 
-				<div class="grid-wrap">
-
-					<div class="teaser teaser--content">
-						<span class="head-icon head-icon--small" aria-hidden="true">
-							<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50">
-								<path fill="currentColor" d="M1.18 11.85a.85.85 0 0 1-1-.95V1.34a.85.85 0 0 1 1-.95h9.55a.85.85 0 0 1 1 1v9.5a.85.85 0 0 1-1 .95zm17.2 7.76a.85.85 0 0 1 1 1V30a.85.85 0 0 1-1 .95H1.18a.85.85 0 0 1-1-.95v-9.43a.85.85 0 0 1 1-1zm-3.82 19a.85.85 0 0 1 1 1v9.5a.85.85 0 0 1-1 1H1.18a.85.85 0 0 1-1-1v-9.55a.85.85 0 0 1 1-1zm8.6-27.7a.85.85 0 0 1-1 .95h-5.7a.84.84 0 0 1-1-.95V1.34a.84.84 0 0 1 1-.95h5.73a.85.85 0 0 1 1 1zm0 9.55a.85.85 0 0 1 1-1H41.3a.85.85 0 0 1 1 1V30a.84.84 0 0 1-1 .95H24.1a.84.84 0 0 1-1-.95zm10.5 18.14a.85.85 0 0 1 1 1V49a.85.85 0 0 1-1 1H24.1a.85.85 0 0 1-1-1v-9.45a.85.85 0 0 1 1-1zm-5.73-26.76a.84.84 0 0 1-1-.95V1.34a.84.84 0 0 1 1-.95h9.55a.85.85 0 0 1 1 1v9.5a.85.85 0 0 1-1 .95zM52.76 38.6a.85.85 0 0 1 1 1V49a.85.85 0 0 1-1 1H39.38a.85.85 0 0 1-1-1v-9.45a.85.85 0 0 1 1-1zm0-19.1a.85.85 0 0 1 1 1V30a.84.84 0 0 1-1 .95H47a.85.85 0 0 1-1-.95v-9.55a.85.85 0 0 1 1-1z"/>
-							</svg>
-						</span>
-
-						<h3><a href="https://sdk.openui5.org/#/topic/2d3eb2f322ea4a82983c1c62a33ec4ae">Content Delivery Network</a></h3>
-
-						<p>Consume OpenUI5 from our CDN with high performance and no setup needed.</p>
-					</div>
-
-					<div class="teaser teaser--content">
-						<span class="head-icon head-icon--small" aria-hidden="true">
-							<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50">
-								<path fill="currentColor" d="M49.83 43.32a3.67 3.67 0 0 1-3.61 3.61H3.48a3.46 3.46 0 0 1-2.54-1.07 3.48 3.48 0 0 1-1.07-2.54L7 34.45h35.7zm-40.6-12A3 3 0 0 1 7 30.4a3.12 3.12 0 0 1-.88-2.2V6.34A3.06 3.06 0 0 1 7 4.1a3 3 0 0 1 2.25-.88h31.2a3.05 3.05 0 0 1 2.19.88 3 3 0 0 1 .93 2.24V28.2a3.16 3.16 0 0 1-3.12 3.12zm0-3.12h31.22V6.34H9.24zM31.1 43.8 28 40.7h-6.28l-3.12 3.1z"/>
-							</svg>
-						</span>
-
-						<h3><a href="https://www.npmjs.com/org/openui5">NPM Packages</a></h3>
-
-						<p>Conveniently install library packages and tools for local development.</p>
-					</div>
-
-					<div class="teaser teaser--content">
-						<span class="head-icon head-icon--small" aria-hidden="true">
-							<svg xmlns="http://www.w3.org/2000/svg"  fill="currentColor" class="github" viewBox="0 0 16 16">
-								<path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/>
-							</svg>
-						</span>
-
-						<h3><a href="https://github.com/UI5/openui5">GitHub</a></h3>
-
-						<p>Contribute to OpenUI5, report issues, or consume the latest features straight from the source.</p>
-					</div>
-
+				<div class="releases-hero-actions">
+					<a id="stable-release-btn" class="btn" href="https://sdk.openui5.org/" rel="follow external" hreflang="en" style="display: none;">
+						<svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+							<polyline points="7 10 12 15 17 10"/>
+							<line x1="12" y1="15" x2="12" y2="3"/>
+						</svg>
+						Download Stable Release (1.154.0)
+					</a>
+					<a class="btn btn-lite" href="https://openui5nightly.hana.ondemand.com/" rel="follow external" hreflang="en">Browse Nightly Demo Kit</a>
 				</div>
-
 			</div>
 		</section>
 
-		<section class="darkened">
+		<!-- What's New Section -->
+		<section class="releases-whatsnew-section alternate">
 			<div class="wrap">
-				<h2>Explore</h2>
+				<svg class="releases-whatsnew-bird" xmlns="http://www.w3.org/2000/svg" width="162" height="199" viewBox="0 0 162 199" fill="none" role="img" aria-hidden="true">
+					<path d="M98.8072 34.114C101.097 34.884 103.547 35.864 105.687 37.284C108.047 38.844 110.367 40.224 112.417 42.254C118.527 48.304 122.117 56.074 123.697 64.464C124.147 66.844 123.777 69.404 124.717 71.644C125.957 74.564 127.687 77.244 127.527 80.614C127.177 87.914 123.507 93.894 118.157 98.944L135.527 90.574C139.627 88.594 143.537 86.774 147.757 85.204C151.167 83.934 156.157 82.944 158.957 84.984C164.167 88.794 160.417 97.164 157.107 102.194C155.357 104.844 153.677 107.434 151.417 109.664L143.247 117.724C145.157 118.674 146.987 119.074 148.317 120.374C150.327 122.334 150.267 125.254 149.157 127.744C146.217 134.364 137.757 138.484 131.447 141.764C132.717 143.274 133.837 144.934 133.477 146.804C132.657 151.084 127.137 153.844 123.307 154.514C122.847 152.674 122.087 150.924 120.907 149.284L118.757 146.284C118.247 146.964 118.457 147.604 118.377 148.304L117.547 155.264C117.927 155.264 118.277 155.204 118.477 155.364C118.197 155.414 117.917 155.614 117.367 155.474C116.977 157.934 116.007 159.994 114.887 162.144C112.367 166.944 108.627 170.754 104.017 173.364C102.087 174.454 100.177 175.464 98.0272 176.014C93.6072 177.154 89.1673 177.694 84.4273 177.554L79.4671 177.414C76.6271 177.104 73.7271 176.624 70.9671 175.844L66.5872 174.034C65.9272 173.764 65.1274 173.684 64.7074 173.434C62.7374 172.244 60.7473 171.154 58.9373 169.534C54.6973 165.734 51.7772 160.794 50.3272 155.494L49.2872 146.994C49.4672 146.564 48.7872 145.294 48.3372 145.654C45.6472 147.794 43.8573 150.664 42.3673 153.634C42.1673 154.034 41.9873 154.354 42.1173 154.814C39.5673 154.364 37.0373 153.954 34.6073 152.724C32.1773 151.494 29.8471 149.604 29.2271 146.794C28.8171 144.944 29.9973 143.214 31.1373 141.744C24.8873 138.604 17.3672 135.124 13.5272 128.964C12.2872 126.974 11.6071 124.774 12.2271 122.484C12.6871 120.774 14.1273 119.654 15.6573 118.954L18.6473 117.584L12.0672 111.304C7.28723 106.744 2.4373 99.914 0.517301 93.784C-0.222699 91.424 -0.232806 89.014 0.907194 86.844C3.39719 82.104 10.2573 83.654 15.0973 85.434C20.8873 87.554 26.2273 90.094 31.8573 92.794C39.7773 96.584 47.4773 100.244 55.6173 103.434C55.8673 103.534 56.0872 103.684 56.2572 103.654C56.3772 103.634 56.4973 103.474 56.6673 103.334C56.5473 104.094 57.2772 104.274 57.7772 104.534C62.4872 106.984 67.0172 109.314 72.0172 111.104C83.3172 115.144 98.3072 116.744 107.547 108.444C108.817 107.304 110.097 106.254 110.707 104.524C107.717 106.194 104.857 107.604 101.547 108.374C96.5472 109.534 91.6673 109.924 86.5872 109.714C76.5472 109.294 66.9273 107.174 57.9273 102.644C57.7673 102.564 57.6072 102.474 57.5372 102.464C57.4672 102.454 57.3071 102.604 57.2271 102.684L54.8372 100.584L49.7872 96.654C45.4272 92.604 42.5573 87.454 41.6373 81.574C40.8273 76.444 44.0672 72.624 44.2572 71.404C44.8272 67.844 45.0073 64.414 45.9273 60.944C49.7273 46.604 58.3473 37.704 72.3573 33.264C74.1773 35.994 77.1072 38.374 80.3372 39.534C84.5273 41.034 88.9071 41.364 93.4671 41.994C93.0271 40.694 91.9273 40.254 90.8473 39.734C86.6573 37.694 82.7972 35.124 79.7572 31.544C79.0872 30.754 78.7272 30.144 78.7572 29.254C82.1072 30.764 85.5671 31.914 89.2271 32.934C91.6171 33.594 93.9573 35.064 94.9173 37.394C95.5573 38.934 94.9072 40.624 95.2672 42.324C97.5372 40.014 98.4872 37.104 98.8172 34.114H98.8072ZM102.447 73.764C104.277 75.834 107.527 75.644 109.167 73.324C110.347 71.654 110.427 69.274 109.197 67.454C107.637 65.154 104.067 65.084 102.347 67.204C100.697 69.244 100.797 71.894 102.447 73.764ZM87.7572 72.394C88.2772 70.714 88.1571 69.074 87.2271 67.834C86.3671 66.694 85.0571 65.954 83.4671 65.964C81.4971 65.974 79.7973 66.734 78.9273 68.334C78.0673 69.914 77.9873 72.014 79.1673 73.454C80.3473 74.894 82.1572 75.734 84.0372 75.414C85.5472 75.154 87.2172 74.174 87.7672 72.384L87.7572 72.394ZM99.6473 78.034C99.1573 76.554 98.4373 75.444 97.3573 74.624C95.8873 73.514 94.0073 73.564 92.3973 74.474C91.0173 75.254 90.0173 76.744 90.1273 78.564C93.1873 78.954 97.1573 79.344 99.6473 78.034ZM78.8773 77.754C77.0173 74.474 66.4573 75.254 67.3573 78.444C67.5473 79.104 68.1373 79.524 68.8773 79.824C73.9873 81.834 80.0073 79.764 78.8673 77.754H78.8773ZM119.427 78.024C119.087 74.884 108.557 75.194 108.587 78.244C108.617 81.294 119.817 81.714 119.427 78.024ZM99.3272 79.964C99.1672 79.814 98.9172 79.584 98.5672 79.594L90.0072 79.864C90.2472 82.874 93.0874 85.174 95.9574 84.714C99.3074 84.164 99.6672 80.294 99.3272 79.964Z" fill="#FE5715"/>
+					<path d="M98.0373 176.014C100.187 175.454 102.097 174.454 104.027 173.364L104.147 181.624L103.897 188.644C108.127 188.324 112.307 188.414 116.337 189.554C117.677 189.934 118.827 190.694 119.527 191.834C120.007 192.614 119.807 193.484 119.387 194.074C118.827 194.864 118.077 194.894 117.127 194.754C117.517 196.104 117.487 197.164 116.707 197.804C115.927 198.444 114.967 198.494 113.927 198.184L105.247 195.514C98.3573 193.394 94.2173 197.314 92.7973 194.324C91.6773 191.974 94.9173 190.354 97.7873 189.404L98.0173 178.074L98.0373 176.024V176.014Z" fill="#FB8E1A"/>
+					<path d="M70.9873 175.844C70.9573 175.924 70.9874 176.024 71.0874 176.034C70.7274 176.524 70.7473 177.334 70.7873 178.054L71.3474 188.194C71.3874 188.854 72.0574 189.454 72.5974 189.654C75.5074 190.694 79.1674 192.054 78.1374 194.424C77.8274 195.144 76.9773 195.764 76.0473 195.614L72.0473 194.964C70.4273 194.704 68.9674 195.134 67.5974 195.934C65.5974 196.904 63.7575 197.984 61.6875 198.604C59.7575 198.324 58.6674 196.844 59.0774 194.754C56.6874 194.364 54.0574 195.854 52.4074 194.974C51.5774 194.534 51.0173 193.884 50.9773 193.034C50.8473 190.794 54.7875 189.124 57.1875 189.034L65.5874 188.704L65.1574 184.984L64.7273 173.434C65.1473 173.684 65.9574 173.764 66.6074 174.034L70.9873 175.844Z" fill="#FB8E1A"/>
+					<path d="M98.327 33.524C97.087 33.074 95.807 32.784 94.337 32.524C93.667 30.764 92.5572 29.474 91.2072 28.204L84.557 21.964C83.457 20.564 81.9872 19.544 81.4472 17.914C81.3072 13.024 82.687 7.95402 85.767 4.09402L88.9371 0.784026C89.4171 0.284026 89.8671 -0.18598 90.6571 0.0740196C88.1671 4.63402 89.5571 10.754 91.8971 15.384L96.1471 23.794C97.6171 26.694 98.527 29.704 98.587 32.994C98.587 33.244 98.567 33.424 98.337 33.514L98.327 33.524Z" fill="#FBCA29"/>
+					<path d="M81.4475 17.924C81.9875 19.554 83.4473 20.574 84.5573 21.974L91.2075 28.214C92.5575 29.474 93.6574 30.774 94.3374 32.534C95.8174 32.804 97.0874 33.084 98.3274 33.534L98.8073 34.124C98.4873 37.114 97.5373 40.024 95.2573 42.334C94.8873 40.634 95.5374 38.944 94.9074 37.404C93.9474 35.074 91.6073 33.604 89.2173 32.944C85.5573 31.924 82.0973 30.774 78.7473 29.264C78.0973 28.974 77.7675 28.514 77.1975 28.144C76.1975 25.904 75.1173 23.484 74.9673 20.864C74.7373 16.664 75.8074 12.404 78.5774 8.94403C78.5674 12.434 79.3975 15.514 81.4475 17.944V17.924Z" fill="#FB8E1A"/>
+					<path d="M56.6774 103.334C56.7074 103.134 57.0772 102.824 57.2272 102.684C57.3072 102.604 57.4673 102.454 57.5373 102.464C57.6073 102.474 57.7774 102.564 57.9274 102.644C66.9274 107.174 76.5473 109.294 86.5873 109.714C91.6673 109.924 96.5573 109.534 101.547 108.374C104.857 107.604 107.717 106.194 110.707 104.524C110.097 106.254 108.817 107.304 107.547 108.444C98.3073 116.734 83.3273 115.134 72.0173 111.104C67.0073 109.314 62.4773 106.984 57.7773 104.534C57.2773 104.274 56.5474 104.094 56.6674 103.334H56.6774Z" fill="#FE3415"/>
+					<path d="M77.1976 28.124C77.7676 28.494 78.1074 28.954 78.7474 29.244C78.7074 30.134 79.0674 30.744 79.7474 31.534C82.7874 35.114 86.6475 37.684 90.8375 39.724C91.9175 40.254 93.0176 40.684 93.4576 41.984C88.8976 41.354 84.5175 41.024 80.3275 39.524C77.0875 38.364 74.1675 35.984 72.3475 33.254C70.0175 29.764 69.0675 25.334 70.5475 21.054C71.6975 23.644 73.0374 25.404 75.2474 26.844L77.2076 28.124H77.1976Z" fill="#FA5832"/>
+					<path d="M50.3473 155.504C47.5473 155.444 44.7974 155.294 42.1374 154.824C42.0174 154.364 42.1974 154.044 42.3874 153.644C43.8674 150.664 45.6573 147.804 48.3573 145.664C48.8073 145.304 49.4973 146.574 49.3073 147.004L50.3473 155.504Z" fill="#FE3415"/>
+					<path d="M79.4874 177.414C79.3374 178.094 79.0576 178.674 78.7076 179.264L75.1876 185.254C73.2876 182.274 71.9475 179.194 71.0775 176.034C70.9675 176.024 70.9474 175.924 70.9774 175.844C73.7374 176.624 76.6474 177.104 79.4774 177.414H79.4874Z" fill="#FCA628"/>
+					<path d="M123.327 154.514L118.497 155.364C118.297 155.204 117.947 155.264 117.567 155.264L118.397 148.304C118.477 147.614 118.267 146.964 118.777 146.284L120.927 149.284C122.107 150.924 122.867 152.674 123.327 154.514Z" fill="#FE3415"/>
+					<!-- Orange backing fills the eye-socket holes in the body so the closed eyes read as orange, not the page behind. -->
+					<path d="M87.7571 72.394C87.2071 74.184 85.5371 75.164 84.0271 75.424C82.1571 75.744 80.3673 74.934 79.1573 73.464C77.9473 71.994 78.0573 69.924 78.9173 68.344C79.7873 66.744 81.4973 65.984 83.4573 65.974C85.0473 65.964 86.3671 66.694 87.2171 67.844C88.1471 69.094 88.2671 70.724 87.7471 72.404L87.7571 72.394Z" fill="#FE5715"/>
+					<path d="M102.447 73.764C100.797 71.894 100.697 69.244 102.347 67.204C104.067 65.084 107.637 65.154 109.197 67.454C110.427 69.274 110.357 71.6541 109.167 73.3241C107.527 75.6441 104.267 75.834 102.447 73.764Z" fill="#FE5715"/>
+					<g class="releases-bird-eyes">
+						<path d="M87.7571 72.394C87.2071 74.184 85.5371 75.164 84.0271 75.424C82.1571 75.744 80.3673 74.934 79.1573 73.464C77.9473 71.994 78.0573 69.924 78.9173 68.344C79.7873 66.744 81.4973 65.984 83.4573 65.974C85.0473 65.964 86.3671 66.694 87.2171 67.844C88.1471 69.094 88.2671 70.724 87.7471 72.404L87.7571 72.394Z" fill="#080301"/>
+						<path d="M102.447 73.764C100.797 71.894 100.697 69.244 102.347 67.204C104.067 65.084 107.637 65.154 109.197 67.454C110.427 69.274 110.357 71.6541 109.167 73.3241C107.527 75.6441 104.267 75.834 102.447 73.764Z" fill="#080301"/>
+					</g>
+					<path d="M78.8773 77.754C80.0173 79.764 73.9973 81.834 68.8873 79.824C68.1473 79.534 67.5473 79.104 67.3673 78.444C66.4673 75.244 77.0273 74.464 78.8873 77.754H78.8773Z" fill="#FE9516"/>
+					<path d="M119.428 78.024C119.828 81.714 108.628 81.434 108.588 78.244C108.548 75.054 119.088 74.884 119.428 78.024Z" fill="#FE9516"/>
+					<path d="M99.6475 78.034C97.1575 79.344 93.1874 78.954 90.1274 78.564C90.0074 76.744 91.0075 75.254 92.3975 74.474C94.0075 73.564 95.8874 73.514 97.3574 74.624C98.4374 75.444 99.1575 76.554 99.6475 78.034Z" fill="#FBCA29"/>
+					<path d="M99.3274 79.964C99.6774 80.284 99.3075 84.164 95.9575 84.714C93.0875 85.184 90.2473 82.874 90.0073 79.864L98.5674 79.594C98.9174 79.584 99.1674 79.814 99.3274 79.964Z" fill="#FBCA29"/>
+				</svg>
+				<h2>What's New</h2>
+				<p class="releases-whatsnew-text">Find out what's new in the latest versions of OpenUI5, including release highlights and migration notes for 1.154.0.</p>
+				<a class="content-link" href="https://sdk.openui5.org/#/topic/99ac68a5b1c3416ab5c84c99fefa250d">Read release highlights</a>
+			</div>
+		</section>
 
-				<div class="grid-wrap">
-
-					<div class="teaser teaser--content">
-						<span class="head-icon head-icon--small" aria-hidden="true">
-							<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50">
-								<path fill="currentColor" d="M48 2.94a2.06 2.06 0 0 1 1.51.64 2 2 0 0 1 .64 1.51v33.15A2.17 2.17 0 0 1 48 40.38h-3.66a2.46 2.46 0 0 1-1.85-1.07 7.1 7.1 0 0 0-2-2 27.49 27.49 0 0 0-3.26-2c-2.8-1.36-5.32-2.52-7.56-3.46s-4.17-1.71-5.8-2.29c-1.88-.71-3.54-1.27-5-1.66l2.73 16.28a1.92 1.92 0 0 1-.44 1.71 2.13 2.13 0 0 1-1.71.73h-5.33a1.9 1.9 0 0 1-1.95-1.36L6.42 29A2.06 2.06 0 0 0 5 27.71a7.17 7.17 0 0 1-3.46-2 5.14 5.14 0 0 1-1.36-3.66 6 6 0 0 1 2.1-4.82 7.39 7.39 0 0 1 5-1.81h9c.58 0 1.54-.06 2.87-.19a29.67 29.67 0 0 0 4.83-1A51.26 51.26 0 0 0 30.26 12a38.24 38.24 0 0 0 7.16-4.09q1.95-1.37 3.27-2.34a9.3 9.3 0 0 0 1.9-1.76 2 2 0 0 1 1.56-.88zM18.9 18.35a6 6 0 0 1-1.46.19H7.3a4.84 4.84 0 0 0-2.78.83 3 3 0 0 0-1.22 2.68 4.34 4.34 0 0 0 .29 1.32c.2.55.91 1 2.15 1.32a4.59 4.59 0 0 1 2.19 1.17 5.75 5.75 0 0 1 1.41 2L14.8 43.5h3.51c-.65-3.57-1.2-6.76-1.65-9.55l-.59-3.51c-.19-1.17-.36-2.21-.49-3.12s-.29-1.95-.48-3.12c0-.07.45 0 1.36.14l2.44.44zM47 6.06h-2.27a12.29 12.29 0 0 1-2.19 2.05c-.94.72-2.06 1.53-3.36 2.44a44.78 44.78 0 0 1-9.41 5.07A45.54 45.54 0 0 1 22 17.86v7.8q2.24.78 6.48 2.39t10.09 4.43a24.18 24.18 0 0 1 3.76 2.3 13.66 13.66 0 0 1 2.58 2.48h2z"/>
-							</svg>
-						</span>
-
-						<h3><a href="https://sdk.openui5.org/#/topic/99ac68a5b1c3416ab5c84c99fefa250d">What's New</a></h3>
-
-						<p>Find out what's new in the latest versions of OpenUI5.</p>
+		<!-- Consume Section -->
+		<section class="releases-consume">
+			<div class="wrap">
+				<h2>Consume</h2>
+				<p class="releases-consume-desc">Choose the distribution channel that fits your project setup.</p>
+				<div class="releases-cards">
+					<div class="releases-card">
+						<div class="releases-card-header">
+							<span class="releases-card-icon" aria-hidden="true">
+								<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+									<rect x="3" y="3" width="7" height="7" rx="1"/>
+									<rect x="14" y="3" width="7" height="7" rx="1"/>
+									<rect x="14" y="14" width="7" height="7" rx="1"/>
+									<rect x="3" y="14" width="7" height="7" rx="1"/>
+								</svg>
+							</span>
+							<a class="releases-card-external" href="https://sdk.openui5.org/#/topic/2d3eb2f322ea4a82983c1c62a33ec4ae" aria-label="Open CDN documentation">
+								<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+									<path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/>
+								</svg>
+							</a>
+						</div>
+						<h3>Content Delivery Network</h3>
+						<p>Consume OpenUI5 from our CDN with high performance and no setup needed.</p>
+						<a class="content-link" href="https://sdk.openui5.org/#/topic/2d3eb2f322ea4a82983c1c62a33ec4ae">View CDN endpoints</a>
 					</div>
-
+					<div class="releases-card">
+						<div class="releases-card-header">
+							<span class="releases-card-icon" aria-hidden="true">
+								<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+									<path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+								</svg>
+							</span>
+							<a class="releases-card-external" href="https://www.npmjs.com/org/openui5" aria-label="Open NPM page">
+								<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+									<path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/>
+								</svg>
+							</a>
+						</div>
+						<h3>NPM Packages</h3>
+						<p>Conveniently install library packages and tools for local development.</p>
+						<div class="releases-card-code">
+							<code>npm i @openui5/sap.m</code>
+							<button class="releases-card-copy" aria-label="Copy npm command">
+								<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+									<rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+									<path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+								</svg>
+							</button>
+						</div>
+						<a class="content-link" href="https://www.npmjs.com/org/openui5">Browse packages</a>
+					</div>
+					<div class="releases-card">
+						<div class="releases-card-header">
+							<span class="releases-card-icon" aria-hidden="true">
+								<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+									<path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4M9 18c-4.51 2-5-2-7-2"/>
+								</svg>
+							</span>
+							<a class="releases-card-external" href="https://github.com/UI5/openui5" aria-label="Open GitHub repository">
+								<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+									<path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/>
+								</svg>
+							</a>
+						</div>
+						<h3>GitHub</h3>
+						<p>Contribute to OpenUI5, report issues, or consume the latest features straight from the source.</p>
+						<a class="content-link" href="https://github.com/UI5/openui5">Open repository</a>
+					</div>
 				</div>
 			</div>
 		</section>
 
-				<section>
+		<!-- All Releases Table -->
+		<section class="releases-table-section">
 			<div class="wrap">
 				<h2>All Releases</h2>
+				<p class="releases-table-subheading">Showing 4 supported releases</p>
 
-				<table class="release-table">
-					<caption class="sr-only">Latest Releases</caption>
-					<thead>
-						<tr>
-							<th scope="col">Version</th>
-							<th scope="col">Download</th>
-							<th scope="col">Documentation</th>
-							<th scope="col">Release Date</th>
-						</tr>
-					</thead>
-					<tbody id="releases-tbody">
-						<tr id="releases-loading">
-							<td colspan="4" style="text-align: center; padding: 2rem;">Loading releases...</td>
-						</tr>
-					</tbody>
-				</table>
+				<div class="releases-table-wrap">
+					<table class="releases-table">
+						<caption class="sr-only">All OpenUI5 Releases</caption>
+						<colgroup>
+							<col class="col-version">
+							<col class="col-download">
+							<col class="col-docs">
+							<col class="col-date">
+						</colgroup>
+						<thead>
+							<tr>
+								<th scope="col">VERSION</th>
+								<th scope="col">DOWNLOAD</th>
+								<th scope="col">DOCUMENTATION</th>
+								<th scope="col">RELEASE DATE</th>
+							</tr>
+						</thead>
+						<tbody id="releases-tbody">
+							<tr>
+								<td colspan="4" style="text-align: center; padding: 2rem;">Loading releases...</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
 
-				<!-- Template for release row (designers can modify this structure) -->
+				<!-- Template for release row -->
 				<template id="tpl-release-row">
 					<tr>
 						<th scope="row" class="release-version"></th>
-						<td class="release-downloads">
+						<td class="release-downloads" data-label="Download">
 							<a class="release-sdk" rel="noopener noreferrer">SDK</a>
 							<a class="release-runtime" rel="noopener noreferrer">Runtime</a>
 							<a class="release-mobile" rel="noopener noreferrer">Runtime Mobile</a>
 						</td>
-						<td class="release-docs">
+						<td class="release-docs" data-label="Documentation">
 							<a class="release-demokit" rel="noopener noreferrer">Demo Kit</a>
 							<a class="release-notes" rel="noopener noreferrer">Release Notes</a>
 						</td>
-						<td class="release-date"></td>
+						<td class="release-date" data-label="Release Date"></td>
 					</tr>
 				</template>
 
-				<!-- Template for error message (designers can modify this structure) -->
+				<!-- Template for error message -->
 				<template id="tpl-error-row">
-					<tr id="releases-error">
+					<tr>
 						<td colspan="4" style="text-align: center; padding: 2rem; color: #d32f2f;" class="error-message"></td>
 					</tr>
 				</template>

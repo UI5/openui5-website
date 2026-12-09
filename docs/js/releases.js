@@ -83,14 +83,27 @@
     return tpl ? tpl.content.firstElementChild.cloneNode(true) : null;
   }
 
-  function renderReleaseRow(release) {
+  function renderReleaseRow(release, isFirst) {
     const node = cloneTpl('tpl-release-row');
     if (!node) return null;
 
     // Populate version
     const versionEl = node.querySelector('.release-version');
     if (versionEl) {
-      versionEl.textContent = release.version;
+      // Clear existing content
+      versionEl.innerHTML = '';
+
+      // Add version text
+      const versionText = document.createTextNode(release.version);
+      versionEl.appendChild(versionText);
+
+      // Add "Latest" badge to the first release
+      if (isFirst) {
+        const badge = document.createElement('span');
+        badge.className = 'release-version-badge';
+        badge.textContent = 'Latest';
+        versionEl.appendChild(badge);
+      }
     }
 
     // Populate download links
@@ -168,8 +181,8 @@
     updateStableReleaseButton(latestLTMRelease);
 
     // Render each release
-    validReleases.forEach(release => {
-      const row = renderReleaseRow(release);
+    validReleases.forEach((release, index) => {
+      const row = renderReleaseRow(release, index === 0);
       if (row) {
         tbody.appendChild(row);
       }
