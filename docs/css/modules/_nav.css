@@ -157,32 +157,12 @@
 .mobile-nav-menu li {
 	margin: 0;
 	width: 100%;
+	padding: 1rem 2rem;
 }
 
-.mobile-nav-menu a {
-	width: 100%;
-	display: block;
-	padding: 1rem 2rem;
-	text-decoration: none;
-	box-sizing: border-box;
-	color: var(--text-color-contrast);
-	text-underline-offset: 0.25rem;
-	transition: color 0.3s ease-in-out, text-decoration 0.3s ease-in-out;
-
-	&:is(:hover) {
-		text-decoration: underline;
-		text-underline-offset: 0.25rem;
-		text-decoration-thickness: 0.0625rem;
-	}
-
-	&:is(:focus, :focus-visible) {
-		outline-offset: -0.5rem;
-		outline: 0.125rem solid var(--brand-color-contrast);
-	}
-
-	&:is(.active, [aria-current="true"]) {
-		color: var(--brand-color-alt);
-	}
+.mobile-nav-menu a.nav-link{
+	display: inline-flex;
+	position: relative;
 }
 
 @media (width <= 768px) {

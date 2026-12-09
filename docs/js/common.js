@@ -108,19 +108,19 @@ document.addEventListener('DOMContentLoaded', function () {
 	
 	<ul class="mobile-nav-menu">
 		<li>
-			<a href="https://sdk.openui5.org/" rel="external" target="_blank" hreflang="en" class="${isActive('documentation') ? 'active' : ''}" ${isActive('documentation') ? 'aria-current="true"' : ''}>SDK</a>
+			<a class="nav-link" href="https://sdk.openui5.org/" rel="external" target="_blank" hreflang="en" class="${isActive('documentation') ? 'active' : ''}" ${isActive('documentation') ? 'aria-current="true"' : ''}>SDK</a>
 		</li>
 		<li>
-			<a href="releases.html" class="${isActive('releases') ? 'active' : ''}" ${isActive('releases') ? 'aria-current="true"' : ''}>Releases</a>
+			<a class="nav-link" href="releases.html" class="${isActive('releases') ? 'active' : ''}" ${isActive('releases') ? 'aria-current="true"' : ''}>Releases</a>
 		</li>
 		<li>
-			<a href="events.html" class="${isActive('events') ? 'active' : ''}" ${isActive('events') ? 'aria-current="true"' : ''}>Events</a>
+			<a class="nav-link" href="events.html" class="${isActive('events') ? 'active' : ''}" ${isActive('events') ? 'aria-current="true"' : ''}>Events</a>
 		</li>
 		<li>
-			<a href="community.html" class="${isActive('community') ? 'active' : ''}" ${isActive('community') ? 'aria-current="true"' : ''}>Community</a>
+			<a class="nav-link" href="community.html" class="${isActive('community') ? 'active' : ''}" ${isActive('community') ? 'aria-current="true"' : ''}>Community</a>
 		</li>
 		<li>
-			<a href="https://github.com/UI5/openui5" rel="external nofollow" target="_blank">Github</a>
+			<a class="nav-link" href="https://github.com/UI5/openui5" rel="external nofollow" target="_blank">Github</a>
 		</li>
 	</ul>
 </div>
