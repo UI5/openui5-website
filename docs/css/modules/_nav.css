@@ -1,10 +1,9 @@
 /* Navigation Container */
 .nav {
-	top: 0;
-	z-index: 1000;
 	background-color: var(--background-color-dark);
 	position: sticky;
-	container-type: scroll-state;
+	top: 0px;
+	z-index: 1000;
 }
 
 /* ==================== DESKTOP ==================== */
@@ -16,10 +15,7 @@
 	align-items: center;
 	padding-block: 1rem;
 	justify-content: flex-end;
-	
-	@container scroll-state(stuck: top) {
-
-	}
+	color: var(--text-color-contrast);
 }
 
 .anchor-nav li {
