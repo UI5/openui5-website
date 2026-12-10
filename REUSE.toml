@@ -15,3 +15,41 @@ path = "docs/images/icons/**"
 precedence = "aggregate"
 SPDX-FileCopyrightText = "Copyright (c) 2019-2024 The Bootstrap Authors"
 SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "docs/ui5con/**/luxon.min.js"
+precedence = "override"
+SPDX-FileCopyrightText = "Copyright 2019 JS Foundation and other contributors"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "docs/ui5con/**/a11y-dialog.min.js"
+precedence = "override"
+SPDX-FileCopyrightText = "Copyright (c) 2021 Kitty Giraudel"
+SPDX-License-Identifier = "MIT"
+
+# styles.css bundles normalize.css v8.0.0 together with own styles
+[[annotations]]
+path = "docs/ui5con/germany2020/styles.css"
+precedence = "aggregate"
+SPDX-FileCopyrightText = ["2026 SAP SE or an SAP affiliate company and OpenUI5 website contributors", "Copyright © Nicolas Gallagher and Jonathan Neal"]
+SPDX-License-Identifier = "Apache-2.0 AND MIT"
+
+
+# Next.js build output: own code (incl. UI5 Web Components on onair2021) bundled with MIT-licensed dependencies
+[[annotations]]
+path = ["docs/ui5con/onair2020/_next/**", "docs/ui5con/onair2021/_next/**"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = [
+	"2026 SAP SE or an SAP affiliate company and OpenUI5 website contributors",
+	"Copyright (c) Facebook, Inc. and its affiliates",
+	"Copyright (c) 2020-2021 Vercel, Inc.",
+	"Copyright (c) 2017 Ryan Florence",
+	"Copyright (c) 2018 Paul Henschel",
+	"Copyright (c) 2015 Wang Zixiao",
+	"Copyright OpenJS Foundation and other contributors <https://openjsf.org/>",
+	"Copyright (c) 2017 Jed Watson",
+	"Copyright (c) 2013 Dulin Marat",
+	"Copyright © Nicolas Gallagher and Jonathan Neal",
+]
+SPDX-License-Identifier = "Apache-2.0 AND MIT"

@@ -76,7 +76,7 @@ var proposalLineupJson = [
     "endTime": "12:00",
     "speakers": [
       {
-        "id": "speaker-29",
+        "id": "speaker-3",
         "firstName": "Florian",
         "lastName": "Vogt",
         "company": "SAP SE",
@@ -160,7 +160,7 @@ var proposalLineupJson = [
     "endTime": "13:25",
     "speakers": [
       {
-        "id": "speaker-11",
+        "id": "speaker-8",
         "firstName": "Lajilekha",
         "lastName": "Vijayan Nair",
         "company": "SAP",
@@ -200,7 +200,7 @@ var proposalLineupJson = [
         "hasPhoto": true
       },
       {
-        "id": "speaker-18",
+        "id": "speaker-11",
         "firstName": "Dharshini",
         "lastName": "S",
         "company": "SAP Labs India",
@@ -221,7 +221,7 @@ var proposalLineupJson = [
     "endTime": "14:15",
     "speakers": [
       {
-        "id": "speaker-24",
+        "id": "speaker-12",
         "firstName": "Syed",
         "lastName": "Anas Ali",
         "company": "SAP Labs India Pvt. Ltd.",
@@ -243,7 +243,7 @@ var proposalLineupJson = [
     "endTime": "12:00",
     "speakers": [
       {
-        "id": "speaker-12",
+        "id": "speaker-13",
         "firstName": "Rajashree",
         "lastName": "Raghavendra",
         "company": "SAP LABS Pvt Ltd",
@@ -252,7 +252,7 @@ var proposalLineupJson = [
         "hasPhoto": true
       },
       {
-        "id": "speaker-13",
+        "id": "speaker-14",
         "firstName": "Vinay",
         "lastName": "Hospete",
         "company": "SAP Labs Pvt Ltd",
@@ -274,7 +274,7 @@ var proposalLineupJson = [
     "endTime": "14:00",
     "speakers": [
       {
-        "id": "speaker-22",
+        "id": "speaker-15",
         "firstName": "Ashish",
         "lastName": "Anand",
         "company": "SAP Labs Pvt Ltd",
@@ -283,7 +283,7 @@ var proposalLineupJson = [
         "hasPhoto": true
       },
       {
-        "id": "speaker-13",
+        "id": "speaker-14",
         "firstName": "Vinay",
         "lastName": "Hospete",
         "company": "SAP Labs Pvt Ltd",
@@ -305,7 +305,7 @@ var proposalLineupJson = [
     "endTime": "16:10",
     "speakers": [
       {
-        "id": "speaker-15",
+        "id": "speaker-16",
         "firstName": "Divya",
         "lastName": "C K",
         "company": "SAP Labs Pvt Ltd",
@@ -314,7 +314,7 @@ var proposalLineupJson = [
         "hasPhoto": true
       },
       {
-        "id": "speaker-16",
+        "id": "speaker-17",
         "firstName": "Maheeth Reddy",
         "lastName": "Chintala",
         "company": "SAP Labs Pvt Ltd",
@@ -336,7 +336,7 @@ var proposalLineupJson = [
     "endTime": "13:30",
     "speakers": [
       {
-        "id": "speaker-14",
+        "id": "speaker-18",
         "firstName": "Jitendra",
         "lastName": "Kansal",
         "company": "SAP Labs India",
@@ -358,7 +358,7 @@ var proposalLineupJson = [
     "endTime": "15:05",
     "speakers": [
       {
-        "id": "speaker-29",
+        "id": "speaker-3",
         "firstName": "Florian",
         "lastName": "Vogt",
         "company": "SAP SE",
@@ -380,7 +380,7 @@ var proposalLineupJson = [
     "endTime": "17:15",
     "speakers": [
       {
-        "id": "speaker-17",
+        "id": "speaker-19",
         "firstName": "Stefan",
         "lastName": "Beck",
         "company": "SAP SE",
@@ -420,7 +420,7 @@ var proposalLineupJson = [
         "hasPhoto": true
       },
       {
-        "id": "speaker-30",
+        "id": "speaker-22",
         "firstName": "Sumit",
         "lastName": "Verma",
         "company": "",
@@ -438,7 +438,7 @@ var proposalLineupJson = [
         "hasPhoto": true
       },
       {
-        "id": "speaker-19",
+        "id": "speaker-24",
         "firstName": "Santhosh",
         "lastName": ".",
         "company": "",
@@ -456,7 +456,7 @@ var proposalLineupJson = [
         "hasPhoto": true
       },
       {
-        "id": "speaker-31",
+        "id": "speaker-26",
         "firstName": "Mounika",
         "lastName": "V",
         "company": "",
@@ -465,7 +465,7 @@ var proposalLineupJson = [
         "hasPhoto": true
       },
       {
-        "id": "speaker-32",
+        "id": "speaker-27",
         "firstName": "Sanchit",
         "lastName": "Shrivastava",
         "company": "",
@@ -496,7 +496,7 @@ var proposalLineupJson = [
         "hasPhoto": true
       },
       {
-        "id": "speaker-33",
+        "id": "speaker-28",
         "firstName": "Mihir Prashant",
         "lastName": "Sagar",
         "company": "",
@@ -505,7 +505,7 @@ var proposalLineupJson = [
         "hasPhoto": true
       },
       {
-        "id": "speaker-26",
+        "id": "speaker-29",
         "firstName": "Krushna",
         "lastName": "Mantri",
         "company": "",
@@ -514,7 +514,7 @@ var proposalLineupJson = [
         "hasPhoto": true
       },
       {
-        "id": "speaker-34",
+        "id": "speaker-30",
         "firstName": "Aayuraditya",
         "lastName": "Saraswat",
         "company": "",
@@ -523,7 +523,7 @@ var proposalLineupJson = [
         "hasPhoto": true
       },
       {
-        "id": "speaker-35",
+        "id": "speaker-31",
         "firstName": "M Akhilesha",
         "lastName": "Acharya",
         "company": "",
@@ -545,7 +545,7 @@ var proposalLineupJson = [
     "endTime": "15:30",
     "speakers": [
       {
-        "id": "speaker-27",
+        "id": "speaker-32",
         "firstName": "Arun Bharathi",
         "lastName": "Kumarasamy",
         "company": "SAP",
@@ -554,7 +554,7 @@ var proposalLineupJson = [
         "hasPhoto": true
       },
       {
-        "id": "speaker-28",
+        "id": "speaker-33",
         "firstName": "Adithya",
         "lastName": "Bokkisum",
         "company": "SAP",
@@ -576,7 +576,7 @@ var proposalLineupJson = [
     "endTime": "13:55",
     "speakers": [
       {
-        "id": "speaker-27",
+        "id": "speaker-32",
         "firstName": "Arun Bharathi",
         "lastName": "Kumarasamy",
         "company": "SAP",

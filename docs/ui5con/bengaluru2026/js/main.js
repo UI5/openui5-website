@@ -293,13 +293,13 @@ var main = new Vue({
 			formattedSpeakers: [],
 			expertCornerLineup: {},
 			expertCornerLineupUnsorted: [],
-			proposalLineupJson: proposalLineupJson,
-			speakerLineupJson: speakerLineupJson
+			proposalLineupJson: (typeof proposalLineupJson !== "undefined" ? proposalLineupJson : []),
+			speakerLineupJson: (typeof speakerLineupJson !== "undefined" ? speakerLineupJson : [])
 		}
 	},
 	async mounted() {
-		this.speakers = speakerLineupJson;
-    this.lineup = proposalLineupJson;
+		this.speakers = (typeof speakerLineupJson !== "undefined" ? speakerLineupJson : []);
+    this.lineup = (typeof proposalLineupJson !== "undefined" ? proposalLineupJson : []);
 		//await this.fetchLineup();
 		this.formattedLineup = this.formatLineup();
 
@@ -319,7 +319,7 @@ var main = new Vue({
       } catch (error) {
         console.error('Error fetching lineup:', error);
         // Fallback to static data if API call fails
-        this.lineup = proposalLineupJson;
+        this.lineup = (typeof proposalLineupJson !== "undefined" ? proposalLineupJson : []);
       }
     },
     openSpeakerInfoModal(speakers, id) {
@@ -577,6 +577,9 @@ var main = new Vue({
 
       speakers.forEach(speaker => {
         speaker.proposals.forEach(proposal => {
+          if (!proposal || typeof proposal !== 'object') {
+            return; // proposals may be plain talk IDs
+          }
           const location = talkIdToRoomMap.get(proposal.id);
           if (location) {
             proposal.location = location;

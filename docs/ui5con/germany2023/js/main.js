@@ -73,18 +73,18 @@ var main = new Vue({
       filter: "all",
       formattedLineup: [],
       activeSpeakers: null,
-      speakerLineupJson: speakerLineupJson,
-      proposalLineupJson: proposalLineupJson
+      speakerLineupJson: (typeof speakerLineupJson !== "undefined" ? speakerLineupJson : []),
+      proposalLineupJson: (typeof proposalLineupJson !== "undefined" ? proposalLineupJson : [])
     };
   },
   mounted() {
     // Speakers Lineup API
-    this.speakers = speakerLineupJson;
+    this.speakers = (typeof speakerLineupJson !== "undefined" ? speakerLineupJson : []);
     this.shuffledSpeakers = this.shuffleSpeakersArray(this.speakers).slice(
     0, 5);
 
     // Proposal Lineup API
-    this.lineup = proposalLineupJson;
+    this.lineup = (typeof proposalLineupJson !== "undefined" ? proposalLineupJson : []);
     this.formattedLineup = this.formatLineup();
 
     let interval;
