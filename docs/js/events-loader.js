@@ -498,6 +498,7 @@
       if (!handle) return;
       const link = cloneTpl('tpl-social-link');
       if (link) {
+        link.setAttribute('class', 'svg-link');
         link.setAttribute('href', fn(handle));
         link.setAttribute('aria-label', icon);
         const use = link.querySelector('use');
@@ -657,6 +658,7 @@
         const recordingLink = cloneTpl('tpl-dialog-link-recording');
         if (recordingLink) {
           recordingLink.setAttribute('href', ev.recordingUrl);
+          recordingLink.setAttribute('class', 'content-link');
           links.push(recordingLink);
         }
       }
@@ -665,6 +667,7 @@
         const joinLink = cloneTpl('tpl-dialog-link-join');
         if (joinLink) {
           joinLink.setAttribute('href', ev.url);
+          joinLink.setAttribute('class', 'content-link');
           links.push(joinLink);
         }
       }
@@ -989,7 +992,7 @@
     } catch (e) {
       console.error('Events initialization failed:', e);
       const up = document.getElementById('upcoming-events');
-      if (up) up.innerHTML = '<li class="latest-event" role="listitem"><p>Event data unavailable.</p></li>';
+      if (up) up.innerHTML = '<li class="card latest-event" role="listitem"><p>Event data unavailable.</p></li>';
     }
   }
 

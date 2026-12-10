@@ -51,7 +51,7 @@
 
 	.event-wrap {
 		background: var(--background-color-alternate);
-		padding: 2.5rem;
+		padding: 2rem;
 		border-radius: .8rem;
 	}
 
@@ -89,7 +89,7 @@
 }
 
 .event-speakers {
-	padding: 2.5rem;
+	padding: 2rem 0;
 	color: var(--text-color);
 }
 

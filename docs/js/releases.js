@@ -96,14 +96,6 @@
       // Add version text
       const versionText = document.createTextNode(release.version);
       versionEl.appendChild(versionText);
-
-      // Add "Latest" badge to the first release
-      if (isFirst) {
-        const badge = document.createElement('span');
-        badge.className = 'release-version-badge';
-        badge.textContent = 'Latest';
-        versionEl.appendChild(badge);
-      }
     }
 
     // Populate download links

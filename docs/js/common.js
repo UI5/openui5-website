@@ -12,7 +12,7 @@ document.addEventListener('DOMContentLoaded', function () {
 	// header navigation
 	document.getElementsByTagName('nav-section')[0].outerHTML = `<ul class="wrap anchor-nav">
 		<li>
-			<a href="index.html" class="nav-link" ${isActive('index.html') ? 'aria-current="true"' : ''} aria-label="Home">
+			<a href="index.html" class="nav-link" aria-label="Home">
 				<span class="sr-only">Link to Home Page</span>
 	
 				<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="logo" viewBox="0 0 689 250">
@@ -43,16 +43,16 @@ document.addEventListener('DOMContentLoaded', function () {
 			</a>
 		</li>
 		<li>
-			<a href="https://sdk.openui5.org/" rel="external" target="_blank" hreflang="en"  class="${isActive('documentation') ? 'nav-link active' : 'nav-link'}" ${isActive('documentation') ? 'aria-current="true"' : 'false'}>SDK</a>
+			<a href="https://sdk.openui5.org/" rel="external" target="_blank" hreflang="en"  class="${isActive('documentation') ? 'nav-link active' : 'nav-link'}" ${isActive('documentation') ? 'aria-current="true"' : ''}>SDK</a>
 		</li>
 		<li>
-			<a href="releases.html" class="${isActive('releases') ? 'nav-link active' : 'nav-link'}" ${isActive('releases') ? 'aria-current="true"' : 'false'}>Releases</a>
+			<a href="releases.html" class="${isActive('releases') ? 'nav-link active' : 'nav-link'}" ${isActive('releases') ? 'aria-current="true"' : ''}>Releases</a>
 		</li>
 		<li>
-			<a href="events.html" class="${isActive('events') ? 'nav-link active' : 'nav-link'}" ${isActive('events') ? 'aria-current="true"' : 'false'}>Events</a>
+			<a href="events.html" class="${isActive('events') ? 'nav-link active' : 'nav-link'}" ${isActive('events') ? 'aria-current="true"' : ''}>Events</a>
 		</li>
 		<li>
-			<a href="community.html" class="${isActive('community') ? 'nav-link active' : 'nav-link'}" ${isActive('community') ? 'aria-current="true"' : 'false'}>Community</a>
+			<a href="community.html" class="${isActive('community') ? 'nav-link active' : 'nav-link'}" ${isActive('community') ? 'aria-current="true"' : ''}>Community</a>
 		</li>
 		<li>
 			<a href="https://github.com/UI5/openui5" rel="external nofollow" target="_blank" class="svg-link">
