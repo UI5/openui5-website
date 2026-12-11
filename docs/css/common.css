@@ -1132,7 +1132,7 @@ article {
 	}
 
 	&.figure-contain--light {
-		background: var(--text-color-contrast);
+		background: var(--background-color);
 	}
 
 	&.figure-contain--round {
@@ -1403,66 +1403,6 @@ article {
 	}
 }
 
-/* ---------------------------- Site Footer ----------------------------  */
-
-footer {
-	background: var(--background-color-dark);
-	color: var(--text-color-contrast);
-
-	.wrap {
-		padding-block: 3rem;
-	}
-}
-
-.footer-container {
-	display: flex;
-	flex-wrap: wrap;
-	align-items: flex-start;
-	justify-content: space-between;
-
-	p {
-		text-wrap: wrap;
-		flex-basis: 100%;
-		margin-block: 0 1lh;
-		text-align: center;
-	}
-}
-
-.links-container {
-	gap: 1rem 2rem;
-	width: 100%;
-	display: flex;
-	white-space: nowrap;
-	flex-wrap: wrap;
-	flex: 1 0 0;
-	justify-content: space-around;
-
-	a {
-		color: var(--text-color);
-	}
-
-	a:is(:hover, :focus) {
-		color: var(--brand-color);
-		text-decoration-color: var(--brand-color-alt);
-	}
-}
-
-@media (width >= 768px) {
-
-	.footer-container {
-		align-items: flex-start;
-
-		p {
-			flex-basis: 50%;
-			text-align: left;
-		}
-	}
-
-	.links-container {
-		justify-content: flex-end;
-	}
-}
-
 /* UI5con ad */
 
 [role="banner"] {
@@ -1616,6 +1556,66 @@ footer {
 	.community img {
 		width: 10rem;
 		margin-block-end: 2rem;
+	}
+}
+
+/* ---------------------------- Site Footer ----------------------------  */
+
+footer {
+	background: var(--background-color-dark);
+	color: var(--text-color-contrast);
+
+	.wrap {
+		padding-block: 3rem;
+	}
+}
+
+.footer-container {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-start;
+	justify-content: space-between;
+
+	p {
+		text-wrap: wrap;
+		flex-basis: 100%;
+		margin-block: 0 1lh;
+		text-align: center;
+	}
+}
+
+.links-container {
+	gap: 1rem 2rem;
+	width: 100%;
+	display: flex;
+	white-space: nowrap;
+	flex-wrap: wrap;
+	flex: 1 0 0;
+	justify-content: space-around;
+
+	a {
+		color: var(--text-color);
+	}
+
+	a:is(:hover, :focus) {
+		color: var(--brand-color);
+		text-decoration-color: var(--brand-color-alt);
+	}
+}
+
+@media (width >= 768px) {
+
+	.footer-container {
+		align-items: flex-start;
+
+		p {
+			flex-basis: 50%;
+			text-align: left;
+		}
+	}
+
+	.links-container {
+		justify-content: flex-end;
 	}
 }
 
