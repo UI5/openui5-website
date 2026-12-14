@@ -1,5 +1,24 @@
 'use strict';
 
+/**
+ * ------------------------------------------------
+ * Community carousel images — EDIT HERE
+ * ------------------------------------------------
+ * To add, remove, or reorder photos, just change the `files` list below.
+ * Paths are relative to the images folder. 
+ */
+const COMMUNITY_CAROUSEL = {
+  folder: 'images/carousel/',
+  alt: 'OpenUI5 community members at event',
+  files: [
+    'img1.JPG', 'img2.JPG', 'img3.JPG', 'img4.JPG', 'img5.JPG',
+    'img6.JPG', 'img7.JPG', 'img8.JPG', 'img9.JPG', 'img10.JPG',
+    'img11.JPG', 'img12.JPG', 'img13.jpg', 'img14.JPG', 'img15.JPG',
+    'img16.JPG', 'img17.JPG', 'img18.jpg', 'img19.JPG', 'img20.JPG',
+    'img21.JPG', 'img22.JPG', 'img23.JPG', 'img24.JPG', 'img25.JPG'
+  ]
+};
+
 document.addEventListener('DOMContentLoaded', function () {
   // Initialize community carousel with random images
   initializeCommunityCarousel();
@@ -75,42 +94,22 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 });
 
-/**
- * Initialize the community carousel: pick a random subset of the image slides
- * already present in the HTML, then duplicate them into 3 sets for seamless scroll.
- */
 function initializeCommunityCarousel() {
   const track = document.getElementById('community-carousel-track');
   if (!track) {
     return;
   }
 
-  // Slides authored in the HTML form the pool to choose from
-  const pool = Array.from(track.children);
-  if (pool.length === 0) {
-    return;
-  }
-
-  // How many to show (data-random="15"); fall back to the whole pool
+  const files = COMMUNITY_CAROUSEL.files;
   const randomCount = parseInt(track.dataset.random, 10);
-  const count = !isNaN(randomCount) ? Math.min(randomCount, pool.length) : pool.length;
-  const selected = getRandomItems(pool, count);
+  const count = !isNaN(randomCount) ? Math.min(randomCount, files.length) : files.length;
+  const selected = getRandomItems(files, count);
 
-  // Build 3 identical sets so the scroll can loop seamlessly.
-  // The middle set (set === 1) keeps the real alt text; the duplicated
-  // sets are decorative and hidden from assistive tech.
+  // Duplicate the slides into 2 sets so the scroll can loop seamlessly
   const fragment = document.createDocumentFragment();
-  for (let set = 0; set < 3; set++) {
-    selected.forEach(function (slide) {
-      const clone = slide.cloneNode(true);
-      if (set !== 1) {
-        clone.setAttribute('aria-hidden', 'true');
-        const img = clone.querySelector('img');
-        if (img) {
-          img.alt = '';
-        }
-      }
-      fragment.appendChild(clone);
+  for (let set = 0; set < 2; set++) {
+    selected.forEach(function (file) {
+      fragment.appendChild(createCommunitySlide(file, set === 0));
     });
   }
 
@@ -120,12 +119,24 @@ function initializeCommunityCarousel() {
   startInfiniteScroll(track, selected.length);
 }
 
-/**
- * Randomly select n items from an array without duplicates
- * @param {Array} array - Source array
- * @param {number} count - Number of items to select
- * @returns {Array} - Array of randomly selected items
- */
+// Create a single community carousel slide element.
+function createCommunitySlide(file, visibleToA11y) {
+  const slide = document.createElement('div');
+  slide.className = 'community-carousel-slide';
+
+  const img = document.createElement('img');
+  img.src = COMMUNITY_CAROUSEL.folder + file;
+  img.loading = 'lazy';
+  img.alt = visibleToA11y ? COMMUNITY_CAROUSEL.alt : '';
+  if (!visibleToA11y) {
+    slide.setAttribute('aria-hidden', 'true');
+  }
+
+  slide.appendChild(img);
+  return slide;
+}
+
+// Randomly select n items from an array without duplicates
 function getRandomItems(array, count) {
   const shuffled = array.slice(); // Create a copy
 
@@ -138,11 +149,7 @@ function getRandomItems(array, count) {
   return shuffled.slice(0, count);
 }
 
-/**
- * Start smooth infinite scrolling for the community carousel
- * @param {HTMLElement} track - The carousel track element
- * @param {number} itemCount - Number of unique images
- */
+// Start smooth infinite scrolling for the community carousel
 function startInfiniteScroll(track, itemCount) {
   // Disable CSS animation and handle with JavaScript instead
   track.style.animation = 'none';
