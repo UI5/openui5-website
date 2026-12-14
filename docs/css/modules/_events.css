@@ -121,7 +121,7 @@
 	background: var(--dark-brand-color);
 }
 
-@media (prefers-color-scheme: dark) {
+:where(:root[data-theme="dark"]) {
 	.submit-event {
 		border-color: var(--text-color);
 	}

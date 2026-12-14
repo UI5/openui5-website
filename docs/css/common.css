@@ -747,7 +747,7 @@ a.svg-link {
 		transform: translateY(-0.0625rem);
 	}
 
-	@media (prefers-color-scheme: dark) {
+	:where(:root[data-theme="dark"]) & {
 		background: var(--brand-color-btn-primary);
 		border-color: var(--brand-color-btn-primary);
 		color: var(--brand-color-dark-bg);
@@ -780,7 +780,7 @@ a.svg-link {
 		color: var(--text-color-contrast);
 	}
 
-	@media (prefers-color-scheme: dark) {
+	:where(:root[data-theme="dark"]) & {
 		color: var(--text-color-contrast);
 		border-color: var(--text-color-contrast);
 
@@ -1621,22 +1621,19 @@ footer {
 
 /* ---------------------------- Dark Mode -----------------------  */
 
-@media (prefers-color-scheme: dark) {
+:root[data-theme="dark"] {
+	--background-color: #252541;
+	--background-color-alternate: #1B1B35;
+	--background-color-dark: #252D52;
+	--brand-color: #111143;
+	--brand-color-alt: #F98613;
+	--brand-color-contrast: #b9d5e8; /* #FF741A */
+	--dark-brand-color: #223548;
+	--text-color: #F4F1EC;
+	--text-color-contrast: #F4F1EC;
+	--btn-bg-color: var(--brand-color);
 
-	:root {
-		--background-color: #252541;
-		--background-color-alternate: #1B1B35;
-		--background-color-dark: #252D52;
-		--brand-color: #111143;
-		--brand-color-alt: #F98613;
-		--brand-color-contrast: #b9d5e8; /* #FF741A */
-		--dark-brand-color: #223548;
-		--text-color: #F4F1EC;
-		--text-color-contrast: #F4F1EC;
-		--btn-bg-color: var(--brand-color);
-		
-		--tag-color-core: #9BACD8;
-		--tag-color-community: var(--brand-color-alt);
-		--tag-color-new: #0070F2;
-	}
+	--tag-color-core: #9BACD8;
+	--tag-color-community: var(--brand-color-alt);
+	--tag-color-new: #0070F2;
 }
