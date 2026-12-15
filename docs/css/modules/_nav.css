@@ -216,6 +216,18 @@
 	grid-template-columns: var(--ts-cell) var(--ts-cell);
 	transition: background 0.3s ease;
 	background: color-mix(in srgb, var(--text-color-contrast) 14%, transparent);
+
+	&::before {
+		content: "";
+		position: absolute;
+		top: var(--ts-gap);
+		left: var(--ts-gap);
+		width: var(--ts-cell);
+		height: var(--ts-cell);
+		border-radius: 50%;
+		background: var(--brand-color-dark-primary);
+		transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), background 0.3s ease;
+	}
 }
 
 .theme-switch__icon {
@@ -237,29 +249,32 @@
 
 .theme-switch__icon--light {
 	color: var(--brand-color-dark-secondary);
-	background: var(--brand-color-dark-primary);
 }
 
 .theme-switch__icon--dark {
-	background: #0070F2;
 	color: color-mix(in srgb, var(--brand-color-light-bg) 70%, transparent);
 	opacity: 0;
 }
 
 .theme-switch--dark {
-	
+	.theme-switch__track::before {
+		background: #0070F2;
+		transform: translateX(var(--ts-cell));
+	}
+
 	.theme-switch__icon--light {
 		opacity: 0;
 	}
-	
+
 	.theme-switch__icon--dark {
 		opacity: 1;
 	}
 }
 
 @media (prefers-reduced-motion: reduce) {
-	
+
 	.theme-switch__track,
+	.theme-switch__track::before,
 	.theme-switch__icon {
 		transition: none;
 	}
