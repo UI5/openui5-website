@@ -599,7 +599,6 @@ a.footer-link {
 
 	&:is(.active, [aria-current="true"]) {
 		color: var(--brand-color-alt);
-		background-size: 100% 0.1875rem, 100% 0.0625rem;
 	}
 
 	&:focus-visible {
