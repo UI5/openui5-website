@@ -8,7 +8,7 @@
 
 /* ==================== DESKTOP ==================== */
 .anchor-nav {
-	gap: 2rem;
+	gap: 1.5rem;
 	display: flex;
 	margin: 0 auto;
 	list-style: none;
@@ -195,16 +195,15 @@
 	margin: 0;
 	padding: 0;
 	cursor: pointer;
-	align-items: center;
 	border-radius: 10rem;
 	display: inline-flex;
 	background: transparent;
 
-	&:is(:focus,:focus-visible) {
+	&:is(:focus-visible) {
 		outline: none;
 
 		.theme-switch__track {
-			border-color: var(--brand-color-alt);
+			outline: 1px solid var(--brand-color-alt);
 		}
 	}
 }
@@ -212,21 +211,17 @@
 .theme-switch__track {
 	display: grid;
 	position: relative;
-	align-items: center;
 	border-radius: 10rem;
 	padding: var(--ts-gap);
-	box-sizing: content-box;
 	grid-template-columns: var(--ts-cell) var(--ts-cell);
-	transition: background 0.3s ease, border-color 0.3s ease;
+	transition: background 0.3s ease;
 	background: color-mix(in srgb, var(--text-color-contrast) 14%, transparent);
-	border: 0.0625rem solid color-mix(in srgb, var(--text-color-contrast) 28%, transparent);
 }
 
 .theme-switch__icon {
 	z-index: 1;
 	display: flex;
-	position: relative;
-	align-items: center;
+	border-radius: 50%;
 	width: var(--ts-cell);
 	height: var(--ts-cell);
 	justify-content: center;
@@ -235,46 +230,35 @@
 
 	svg {
 		width: 72%;
-		height: 72%;
+		aspect-ratio: 1;
 		display: block;
 	}
 }
 
-.theme-switch__thumb {
-	position: absolute;
-	top: var(--ts-gap);
-	border-radius: 50%;
-	left: var(--ts-gap);
-	width: var(--ts-cell);
-	height: var(--ts-cell);
-	background: #fff;
-	box-shadow: 0 0.0625rem 0.1875rem rgba(0, 0, 0, 0.3);
-	transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
 .theme-switch__icon--light {
-	color: #F98613;
+	color: var(--brand-color-dark-secondary);
+	background: var(--brand-color-dark-primary);
 }
 
 .theme-switch__icon--dark {
-	color: #0070F2;
+	background: #0070F2;
+	color: color-mix(in srgb, var(--brand-color-light-bg) 70%, transparent);
 	opacity: 0;
 }
 
-.theme-switch--dark .theme-switch__thumb {
-	transform: translateX(var(--ts-cell));
-}
-
-.theme-switch--dark .theme-switch__icon--light {
-	opacity: 0;
-}
-
-.theme-switch--dark .theme-switch__icon--dark {
-	opacity: 1;
+.theme-switch--dark {
+	
+	.theme-switch__icon--light {
+		opacity: 0;
+	}
+	
+	.theme-switch__icon--dark {
+		opacity: 1;
+	}
 }
 
 @media (prefers-reduced-motion: reduce) {
-	.theme-switch__thumb,
+	
 	.theme-switch__track,
 	.theme-switch__icon {
 		transition: none;

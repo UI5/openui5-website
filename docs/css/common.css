@@ -918,7 +918,7 @@ article {
 	}
 
 	.nav div.mobile-nav {
-		display: inline;
+		display: block;
 	}
 }
 
