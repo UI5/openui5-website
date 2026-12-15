@@ -23,14 +23,44 @@ document.addEventListener('DOMContentLoaded', function () {
   // Initialize community carousel with random images
   initializeCommunityCarousel();
 
-  // Initialize regular carousels
-  document.querySelectorAll('.carousel-wrap').forEach(function (wrap) {
+  // Initialize every carousel on the page
+  document.querySelectorAll('.carousel-wrap').forEach(initCarousel);
+  observeLateCarousels();
+});
+
+
+function observeLateCarousels() {
+  const pending = document.querySelectorAll('.carousel-wrap .carousel:empty');
+  if (pending.length === 0) {
+    return;
+  }
+
+  const observer = new MutationObserver(function (mutations) {
+    mutations.forEach(function (mutation) {
+      const track = mutation.target;
+      if (track.children.length > 0) {
+        const wrap = track.closest('.carousel-wrap');
+        if (wrap) {
+          initCarousel(wrap);
+        }
+      }
+    });
+  });
+
+  pending.forEach(function (track) {
+    observer.observe(track, { childList: true });
+  });
+}
+
+// Initialize a single carousel
+function initCarousel(wrap) {
     const track = wrap.querySelector('.carousel');
     const dotsNav = wrap.querySelector('.carousel-dots');
 
-    if (!track || !dotsNav || track.children.length === 0) {
+    if (!track || !dotsNav || track.children.length === 0 || track.dataset.initialized) {
       return;
     }
+    track.dataset.initialized = 'true';
 
     // Optionally show a random subset of slides (e.g. data-random="6")
     const randomCount = parseInt(track.dataset.random, 10);
@@ -91,8 +121,7 @@ document.addEventListener('DOMContentLoaded', function () {
     });
 
     buildDots();
-  });
-});
+}
 
 function initializeCommunityCarousel() {
   const track = document.getElementById('community-carousel-track');
