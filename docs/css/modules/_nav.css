@@ -210,7 +210,7 @@
 		padding: .2rem;
 		background: var(--brand-color-dark-primary);
 		border-radius: 10rem;
-		transition: all .25s ease-in-out;
+		transition: all .25s cubic-bezier(0, 0, 0.2, 1);
 	}
 	
 	&[aria-checked='true'] {
@@ -240,107 +240,3 @@
 	padding-inline: 0.25rem;
 	color: var(--text-color-contrast);
 } 
-
-/* .theme-switch {
-	--ts-cell: 1.6rem; 
-	--ts-gap: 0.2rem;
-
-	border: 0;
-	margin: 0;
-	padding: 0;
-	cursor: pointer;
-	border-radius: 10rem;
-	display: inline-flex;
-	background: transparent;
-
-	&:is(:focus-visible) {
-		outline: none;
-
-		.theme-switch__track {
-			outline: 1px solid var(--brand-color-alt);
-		}
-	}
-}
-
-.theme-switch__track {
-	display: grid;
-	position: relative;
-	border-radius: 10rem;
-	padding: var(--ts-gap);
-	grid-template-columns: var(--ts-cell) var(--ts-cell);
-	transition: background 0.3s ease;
-	background: color-mix(in srgb, var(--text-color-contrast) 14%, transparent);
-
-	&::before {
-		content: "";
-		position: absolute;
-		top: var(--ts-gap);
-		left: var(--ts-gap);
-		width: var(--ts-cell);
-		height: var(--ts-cell);
-		border-radius: 50%;
-		background: var(--brand-color-dark-primary);
-		transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), background 0.3s ease;
-	}
-}
-
-.theme-switch__icon {
-	z-index: 1;
-	display: flex;
-	border-radius: 50%;
-	width: var(--ts-cell);
-	height: var(--ts-cell);
-	justify-content: center;
-	color: var(--text-color-contrast);
-	transition: color 0.3s ease, opacity 0.3s ease;
-
-	svg {
-		width: 72%;
-		aspect-ratio: 1;
-		display: block;
-	}
-}
-
-.theme-switch__icon--light {
-	color: var(--brand-color-dark-secondary);
-}
-
-.theme-switch__icon--dark {
-	color: color-mix(in srgb, var(--brand-color-light-bg) 70%, transparent);
-	opacity: 0;
-}
-
-.theme-switch--dark {
-	.theme-switch__track::before {
-		background: #0070F2;
-		transform: translateX(var(--ts-cell));
-	}
-
-	.theme-switch__icon--light {
-		opacity: 0;
-	}
-
-	.theme-switch__icon--dark {
-		opacity: 1;
-	}
-}
-
-@media (prefers-reduced-motion: reduce) {
-
-	.theme-switch__track,
-	.theme-switch__track::before,
-	.theme-switch__icon {
-		transition: none;
-	}
-}
-
-.mobile-nav-menu__theme {
-	display: flex;
-	align-items: center;
-	justify-content: space-between;
-}
-
-.mobile-nav-menu__theme-label {
-	padding-inline: 0.25rem;
-	color: var(--text-color-contrast);
-} */
